@@ -1,0 +1,15 @@
+{
+  "name": "easy-interview",
+  "version": "1.0.0",
+  "description": "Electron app invisible to screen capture",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "koffi": "^2.8.14"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0"
+  }
+}
